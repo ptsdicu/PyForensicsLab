@@ -14,7 +14,7 @@ A lightweight Python 3 digital forensics toolkit built with only the standard li
 
 ## Requirements
 
-- Python 3.9+ (standard library only — no extra packages required)
+- Python 3.9+
 
 ## Usage
 
